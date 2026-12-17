@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Riya Mohile · Full Stack Developer</title>
+  <meta name="description" content="Riya Mohile builds REST APIs, payment integrations and production-ready MERN applications." />
+  <meta name="theme-color" content="#0d0910" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230d0910'/%3E%3Ctext x='50%25' y='58%25' text-anchor='middle' font-family='Georgia,serif' font-style='italic' font-size='30' fill='%23f2b8c6'%3ERM%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Manrope:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script type="importmap">
+    { "imports": { "three": "https://unpkg.com/three@0.160.0/build/three.module.js" } }
+  </script>
+</head>
+<body class="is-loading">
+  <!-- Loader -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__inner">
+      <svg class="loader__mark" viewBox="0 0 200 120">
+        <text x="100" y="88" text-anchor="middle">RM</text>
+      </svg>
+      <div class="loader__meta">
+        <span>Riya Mohile — Portfolio</span>
+        <span class="loader__count"><span id="loaderCount">0</span>%</span>
+      </div>
+      <div class="loader__bar"><span id="loaderBar"></span></div>
+    </div>
+  </div>
+
+  <div class="grain" aria-hidden="true"></div>
+  <div class="cursor" aria-hidden="true"><div class="cursor__ring"></div><div class="cursor__dot"></div></div>
+  <div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+  <!-- Nav -->
+  <header class="nav" id="nav">
+    <a href="#top" class="nav__logo" data-magnetic>R<em>m</em></a>
+    <nav class="nav__links" aria-label="Primary">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#work">Work</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a href="#contact" class="btn btn--small nav__cta" data-magnetic><span>Let's talk</span></a>
+    <button class="nav__burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+  </header>
+
+  <div class="menu" id="menu" aria-hidden="true">
+    <nav>
+      <a href="#about"><i>01</i>About</a>
+      <a href="#skills"><i>02</i>Skills</a>
+      <a href="#experience"><i>03</i>Experience</a>
+      <a href="#work"><i>04</i>Work</a>
+      <a href="#contact"><i>05</i>Contact</a>
+    </nav>
+    <div class="menu__foot">
+      <a href="mailto:riyamohile812@gmail.com">riyamohile812@gmail.com</a>
+      <a href="https://www.linkedin.com/in/riyamohile08" target="_blank" rel="noopener">LinkedIn ↗</a>
+    </div>
+  </div>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero" id="hero">
+      <canvas id="heroCanvas" class="hero__canvas"></canvas>
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="hero__content wrap">
+        <p class="eyebrow hero__eyebrow"><span class="dot"></span> Open to Full Stack &amp; Backend roles</p>
+        <h1 class="hero__title">
+          <span class="line"><span class="split">Hi, I'm</span></span>
+          <span class="line"><span class="split hero__name">Riya <em>Mohile.</em></span></span>
+        </h1>
+        <p class="hero__role">
+          <span class="hero__role-static">I build</span>
+          <span class="rotator" id="rotator">
+            <span>reliable REST APIs.</span>
+            <span>secure payment flows.</span>
+            <span>fast React dashboards.</span>
+            <span>production-ready MERN apps.</span>
+          </span>
+        </p>
+        <div class="hero__actions">
+          <a href="#work" class="btn btn--primary" data-magnetic><span>View my work</span><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a href="Riya_Mohile_Resume.pdf" class="btn btn--ghost" target="_blank" rel="noopener" data-magnetic><span>Download résumé</span></a>
+        </div>
+      </div>
+      <div class="hero__meta wrap">
+        <div><b>1.5+</b><span>years shipping<br/>production code</span></div>
+        <div><b>MERN</b><span>Node · Express<br/>MongoDB · React</span></div>
+        <div><b>₹</b><span>Razorpay &amp;<br/>Cashfree integrations</span></div>
+      </div>
+      <a href="#about" class="scroll-cue" aria-label="Scroll down"><span class="scroll-cue__mouse"><span></span></span>Scroll</a>
+    </section>
+
+    <!-- Marquee -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__row" data-dir="-1">
+        <div class="marquee__track">
+          <span>Node.js</span><i>✦</i><span>Express</span><i>✦</i><span>MongoDB</span><i>✦</i><span>React</span><i>✦</i><span>Next.js</span><i>✦</i><span>TypeScript</span><i>✦</i><span>Redux Toolkit</span><i>✦</i><span>Tailwind CSS</span><i>✦</i>
+        </div>
+      </div>
+      <div class="marquee__row marquee__row--alt" data-dir="1">
+        <div class="marquee__track">
+          <span>Razorpay</span><i>✦</i><span>Cashfree</span><i>✦</i><span>Firebase</span><i>✦</i><span>JWT · OTP</span><i>✦</i><span>Nginx</span><i>✦</i><span>PM2</span><i>✦</i><span>Docker</span><i>✦</i><span>Hostinger VPS</span><i>✦</i>
+        </div>
+      </div>
+    </div>
+
+    <!-- About -->
+    <section class="section about wrap" id="about">
+      <div class="section__head">
+        <span class="section__index">01</span>
+        <span class="eyebrow">About me</span>
+      </div>
+      <div class="about__grid">
+        <p class="about__lead" id="aboutLead">
+          I'm a full stack developer who cares about what happens after the click: the API that answers in milliseconds, the payment that settles exactly once, the server that keeps running at 3 a.m. I design REST APIs with Node.js and Express, build interfaces in React and Next.js, and take them all the way to production behind Nginx, SSL and PM2.
+        </p>
+        <aside class="id-card reveal" data-tilt>
+          <div class="id-card__shine"></div>
+          <div class="id-card__top">
+            <div class="id-card__avatar">RM</div>
+            <div>
+              <span class="id-card__label">Currently</span>
+              <b>Backend Developer</b>
+              <span class="id-card__sub">@ Thover</span>
+            </div>
+          </div>
+          <dl class="id-card__rows">
+            <div><dt>Name</dt><dd>Riya Mohile</dd></div>
+            <div><dt>Focus</dt><dd>APIs · Payments · Auth</dd></div>
+            <div><dt>Degree</dt><dd>B.Tech CSE · 8.0 CGPA</dd></div>
+            <div><dt>Based in</dt><dd>India</dd></div>
+          </dl>
+          <div class="id-card__status"><span class="dot"></span>Available for new opportunities</div>
+        </aside>
+      </div>
+      <div class="stats">
+        <div class="stat reveal"><b><span data-count="1.5" data-decimals="1">0</span>+</b><span>Years of professional experience</span></div>
+        <div class="stat reveal"><b><span data-count="2">0</span></b><span>Payment gateways in production</span></div>
+        <div class="stat reveal"><b><span data-count="6">0</span></b><span>Backend modules shipped at Thover</span></div>
+        <div class="stat reveal"><b><span data-count="8.0" data-decimals="1">0</span></b><span>CGPA, B.Tech Computer Science</span></div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section skills wrap" id="skills">
+      <div class="section__head">
+        <span class="section__index">02</span>
+        <span class="eyebrow">Toolkit</span>
+      </div>
+      <h2 class="section__title split-words">The tools I reach for <em>every day.</em></h2>
+      <div class="skills__grid">
+        <article class="skill-card reveal" data-spot>
+          <div class="skill-card__icon"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h10M4 17h7"/><circle cx="18" cy="16" r="3"/></svg></div>
+          <h3>Backend &amp; APIs</h3>
+          <p>Designing clean REST resources with sensible auth and validation.</p>
+          <ul><li>Node.js</li><li>Express.js</li><li>REST</li><li>JWT</li><li>OTP auth</li><li>Mongoose</li></ul>
+        </article>
+        <article class="skill-card reveal" data-spot>
+          <div class="skill-card__icon"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 9h18M8 21h8"/></svg></div>
+          <h3>Frontend</h3>
+          <p>Responsive, state-aware interfaces wired to real APIs.</p>
+          <ul><li>React.js</li><li>Next.js</li><li>Redux Toolkit</li><li>Context API</li><li>Tailwind</li><li>Bootstrap</li></ul>
+        </article>
+        <article class="skill-card reveal" data-spot>
+          <div class="skill-card__icon"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v6c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></svg></div>
+          <h3>Databases</h3>
+          <p>Modelling documents and relations with consistency in mind.</p>
+          <ul><li>MongoDB</li><li>MySQL</li><li>Mongoose</li></ul>
+        </article>
+        <article class="skill-card reveal" data-spot>
+          <div class="skill-card__icon"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M6 15h4"/></svg></div>
+          <h3>Integrations</h3>
+          <p>Payments, notifications and AI, integrated end to end.</p>
+          <ul><li>Razorpay</li><li>Cashfree</li><li>Firebase Auth</li><li>FCM</li><li>Firebase Storage</li><li>OpenRouter</li></ul>
+        </article>
+        <article class="skill-card reveal" data-spot>
+          <div class="skill-card__icon"><svg viewBox="0 0 24 24"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6z"/><path d="M9 12l2 2 4-4"/></svg></div>
+          <h3>Deployment</h3>
+          <p>From git push to a domain with SSL and a process manager.</p>
+          <ul><li>Hostinger VPS</li><li>Nginx</li><li>Let's Encrypt</li><li>PM2</li><li>Docker</li><li>Render</li><li>Vercel</li></ul>
+        </article>
+        <article class="skill-card reveal" data-spot>
+          <div class="skill-card__icon"><svg viewBox="0 0 24 24"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg></div>
+          <h3>Languages &amp; tools</h3>
+          <p>Typed where it matters, tested before it ships.</p>
+          <ul><li>JavaScript</li><li>TypeScript</li><li>C++</li><li>Git</li><li>GitHub</li><li>Postman</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section class="section experience wrap" id="experience">
+      <div class="section__head">
+        <span class="section__index">03</span>
+        <span class="eyebrow">Experience</span>
+      </div>
+      <h2 class="section__title split-words">Where I've been <em>building.</em></h2>
+      <div class="timeline">
+        <div class="timeline__line"><span id="timelineFill"></span></div>
+
+        <article class="job reveal">
+          <div class="job__node"></div>
+          <div class="job__when"><span class="pill pill--live"><span class="dot"></span>Current</span>July 2026 — Present</div>
+          <div class="job__body">
+            <h3>Backend Developer <span>· Thover</span></h3>
+            <ul>
+              <li>Built and maintained REST APIs in <b>Node.js, Express, TypeScript and MongoDB</b> for stores, products, orders, subscriptions, wallets and withdrawals.</li>
+              <li>Implemented <b>OTP authentication and JWT authorization</b>, with admin access control enforced in Express middleware.</li>
+              <li>Integrated <b>Razorpay and Cashfree</b>, Firebase real-time notifications and Firebase Storage for images.</li>
+              <li>Built responsive dashboards with <b>React, Next.js and Tailwind</b> on top of those APIs.</li>
+              <li>Deployed to a <b>Hostinger VPS</b>: Nginx reverse proxy and domain routing, Let's Encrypt SSL, and processes managed with PM2.</li>
+            </ul>
+            <div class="tags"><span>TypeScript</span><span>Express</span><span>MongoDB</span><span>Razorpay</span><span>Cashfree</span><span>Nginx</span><span>PM2</span></div>
+          </div>
+        </article>
+
+        <article class="job reveal">
+          <div class="job__node"></div>
+          <div class="job__when">Jan 2025 — June 2026</div>
+          <div class="job__body">
+            <h3>Full Stack Developer <span>· Agnistoka Technology</span></h3>
+            <ul>
+              <li>Built responsive UI components with <b>React.js and Tailwind CSS</b>.</li>
+              <li>Integrated frontends with backend REST APIs for reliable end-to-end data flow.</li>
+              <li>Tested and debugged APIs in <b>Postman</b> to resolve integration issues.</li>
+              <li>Managed application state with <b>Redux and the Context API</b>.</li>
+              <li>Worked with <b>MySQL</b> for data validation and management.</li>
+            </ul>
+            <div class="tags"><span>React</span><span>Redux</span><span>Tailwind</span><span>MySQL</span><span>Postman</span></div>
+          </div>
+        </article>
+
+        <article class="job reveal">
+          <div class="job__node"></div>
+          <div class="job__when">2020 — 2024</div>
+          <div class="job__body">
+            <h3>B.Tech, Computer Science <span>· ITM College, RGPV</span></h3>
+            <p class="job__note">Graduated with a CGPA of <b>8.0 / 10</b>.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Work -->
+    <section class="section work" id="work">
+      <div class="wrap">
+        <div class="section__head">
+          <span class="section__index">04</span>
+          <span class="eyebrow">Selected work</span>
+        </div>
+        <h2 class="section__title split-words">Things I've <em>built.</em></h2>
+      </div>
+
+      <article class="project wrap" id="project-ai">
+        <div class="project__info reveal">
+          <span class="project__num">01</span>
+          <h3>AI Interview Agent</h3>
+          <p class="project__kind">SaaS platform</p>
+          <p>Upload a résumé and get an interview built for it. The platform analyses the résumé, generates personalised questions through the OpenRouter API, and tracks a report for every session.</p>
+          <ul class="project__points">
+            <li>REST APIs for résumé processing, interview generation and report tracking</li>
+            <li>Firebase authentication for user sessions</li>
+            <li>Razorpay-powered credits that gate premium features</li>
+            <li>Responsive React interface, deployed on Render</li>
+          </ul>
+          <div class="tags"><span>MERN</span><span>OpenRouter</span><span>Razorpay</span><span>Firebase</span><span>Render</span></div>
+          <a class="link-arrow" href="#" data-github="ai-interview-agent" target="_blank" rel="noopener">View on GitHub <svg viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+        </div>
+        <div class="project__visual reveal" data-tilt>
+          <div class="window">
+            <div class="window__bar"><i></i><i></i><i></i><span>interview-agent.app</span></div>
+            <div class="window__body ai">
+              <div class="ai__side">
+                <div class="ai__file">
+                  <div class="ai__file-icon">PDF</div>
+                  <div><b>resume.pdf</b><span id="aiStatus">Analysing…</span></div>
+                  <div class="ai__scan"></div>
+                </div>
+                <div class="ai__skills" id="aiSkills"></div>
+                <div class="ai__credits">
+                  <span>Credits</span><b id="aiCredits">12</b>
+                  <em>Razorpay</em>
+                </div>
+              </div>
+              <div class="ai__chat" id="aiChat"></div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="project project--flip wrap" id="project-auction">
+        <div class="project__info reveal">
+          <span class="project__num">02</span>
+          <h3>Online Auction Platform</h3>
+          <p class="project__kind">Real-time bidding</p>
+          <p>A marketplace where users list items and bid against each other live. Prices update as bids land, and each auction keeps a full bid history.</p>
+          <ul class="project__points">
+            <li>Bid management logic with dynamic price updates</li>
+            <li>REST APIs for auctions, users and bid history</li>
+            <li>MongoDB storage for auctions and bids</li>
+            <li>Tested and debugged for a smooth bidding experience</li>
+          </ul>
+          <div class="tags"><span>MongoDB</span><span>Express</span><span>React</span><span>Node.js</span></div>
+          <a class="link-arrow" href="#" data-github="online-auction-platform" target="_blank" rel="noopener">View on GitHub <svg viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+        </div>
+        <div class="project__visual reveal" data-tilt>
+          <div class="window">
+            <div class="window__bar"><i></i><i></i><i></i><span>auction.live</span></div>
+            <div class="window__body auction">
+              <div class="auction__item">
+                <div class="auction__img"><div class="auction__gem"></div><span class="pill pill--live"><span class="dot"></span>Live</span></div>
+                <div class="auction__detail">
+                  <span class="auction__lot">Lot #214 · Vintage film camera</span>
+                  <div class="auction__price"><span>Current bid</span><b id="auctionPrice">₹12,400</b></div>
+                  <div class="auction__row"><span>Ends in</span><b id="auctionTimer">04:59</b></div>
+                  <div class="auction__btn">Place bid</div>
+                </div>
+              </div>
+              <div class="auction__history">
+                <div class="auction__history-head"><span>Bid history</span><span id="auctionBids">18 bids</span></div>
+                <ul id="auctionList"></ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- Architecture -->
+    <section class="section arch wrap" id="arch">
+      <div class="section__head">
+        <span class="section__index">05</span>
+        <span class="eyebrow">How I ship</span>
+      </div>
+      <h2 class="section__title split-words">From request to <em>production.</em></h2>
+      <p class="arch__sub reveal">The stack I deploy and run myself: every request on its way from the browser to the database, plus the services it talks to.</p>
+      <div class="arch__board reveal">
+        <svg viewBox="0 0 1000 400" class="arch__svg" role="img" aria-label="Architecture: Client to Nginx with SSL, to PM2 running Node and Express, to MongoDB, with Razorpay, Cashfree and Firebase as integrations">
+          <defs>
+            <linearGradient id="g-line" x1="0" x2="1"><stop offset="0" stop-color="#f2b8c6"/><stop offset="1" stop-color="#c9b3ff"/></linearGradient>
+          </defs>
+          <g class="arch__paths">
+            <path id="p1" d="M170 200 H290"/>
+            <path id="p2" d="M450 200 H550"/>
+            <path id="p3" d="M710 200 H820"/>
+            <path id="p4" d="M630 160 V120 Q630 80 590 80 H460"/>
+            <path id="p5" d="M630 240 V280 Q630 320 670 320 H780"/>
+            <path id="p6" d="M630 160 V120 Q630 80 670 80 H780"/>
+          </g>
+          <g class="arch__packets">
+            <circle r="4"><animateMotion dur="2.2s" repeatCount="indefinite"><mpath href="#p1"/></animateMotion></circle>
+            <circle r="4"><animateMotion dur="2.2s" begin=".7s" repeatCount="indefinite"><mpath href="#p2"/></animateMotion></circle>
+            <circle r="4"><animateMotion dur="2.2s" begin="1.4s" repeatCount="indefinite"><mpath href="#p3"/></animateMotion></circle>
+            <circle r="4"><animateMotion dur="3s" begin=".3s" repeatCount="indefinite"><mpath href="#p4"/></animateMotion></circle>
+            <circle r="4"><animateMotion dur="3s" begin="1.1s" repeatCount="indefinite"><mpath href="#p5"/></animateMotion></circle>
+            <circle r="4"><animateMotion dur="3s" begin="1.9s" repeatCount="indefinite"><mpath href="#p6"/></animateMotion></circle>
+          </g>
+          <g class="arch__node"><rect x="20" y="160" width="150" height="80" rx="16"/><text x="95" y="196">Client</text><text class="s" x="95" y="218">React · Next.js</text></g>
+          <g class="arch__node arch__node--hi"><rect x="290" y="160" width="160" height="80" rx="16"/><text x="370" y="196">Nginx</text><text class="s" x="370" y="218">SSL · reverse proxy</text></g>
+          <g class="arch__node arch__node--hi"><rect x="550" y="160" width="160" height="80" rx="16"/><text x="630" y="196">Node · Express</text><text class="s" x="630" y="218">PM2 · JWT · OTP</text></g>
+          <g class="arch__node"><rect x="820" y="160" width="160" height="80" rx="16"/><text x="900" y="196">MongoDB</text><text class="s" x="900" y="218">Mongoose</text></g>
+          <g class="arch__node arch__node--sm"><rect x="300" y="50" width="160" height="60" rx="14"/><text x="380" y="78">Razorpay</text><text class="s" x="380" y="96">payments</text></g>
+          <g class="arch__node arch__node--sm"><rect x="780" y="50" width="160" height="60" rx="14"/><text x="860" y="78">Cashfree</text><text class="s" x="860" y="96">payouts · payments</text></g>
+          <g class="arch__node arch__node--sm"><rect x="780" y="290" width="160" height="60" rx="14"/><text x="860" y="318">Firebase</text><text class="s" x="860" y="336">notifications · storage</text></g>
+          <text class="arch__caption" x="20" y="380">Hostinger VPS · Let's Encrypt · PM2 process manager</text>
+        </svg>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+      <div class="contact__glow" aria-hidden="true"></div>
+      <div class="wrap">
+        <div class="section__head">
+          <span class="section__index">06</span>
+          <span class="eyebrow">Contact</span>
+        </div>
+        <h2 class="contact__title split-words">Let's build something <em>reliable</em> together.</h2>
+        <p class="contact__sub reveal">I'm looking for a Full Stack or Backend Developer role where I can build reliable, scalable products. Whether you have a role in mind or just want to say hello, my inbox is open.</p>
+        <div class="contact__actions reveal">
+          <button class="btn btn--primary btn--big" id="copyEmail" data-magnetic data-email="riyamohile812@gmail.com">
+            <span>riyamohile812@gmail.com</span>
+            <svg viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+          </button>
+        </div>
+        <div class="contact__links reveal">
+          <a href="https://www.linkedin.com/in/riyamohile08" target="_blank" rel="noopener"><span>LinkedIn</span><svg viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+          <a href="mailto:riyamohile812@gmail.com"><span>Email</span><svg viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+          <a href="tel:+917898356009"><span>+91 78983 56009</span><svg viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+          <a href="Riya_Mohile_Resume.pdf" target="_blank" rel="noopener"><span>Résumé (PDF)</span><svg viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+        </div>
+      </div>
+      <footer class="footer wrap">
+        <span>© <span id="year">2026</span> Riya Mohile</span>
+        <span>Designed &amp; built with care</span>
+        <a href="#top" class="footer__top">Back to top ↑</a>
+      </footer>
+    </section>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">Email copied to clipboard</div>
+
+  <script src="https://unpkg.com/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://unpkg.com/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script type="module" src="main.js"></script>
+</body>
+</html>
